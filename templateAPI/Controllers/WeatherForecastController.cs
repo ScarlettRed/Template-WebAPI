@@ -29,4 +29,11 @@ public class WeatherForecastController : ControllerBase
         })
         .ToArray();
     }
+
+    [HttpGet(Name = "Random")]
+    public string Random()
+    {
+        string r = "Random";
+        return r;
+    }
 }
